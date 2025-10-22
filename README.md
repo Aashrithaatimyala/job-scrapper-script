@@ -108,3 +108,4 @@ Pull requests are welcome. For major changes, please open an issue first to disc
 This project is licensed under the MIT License.X
 Write README.md file for this project. Make it detailed as possible.
 X
+# job-scrapper-script
